@@ -1,0 +1,20 @@
+{
+  "name": "Control Tarjetas",
+  "short_name": "Tarjetas",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#1a73e8",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/rodolfosaavedrardz-dotcom/icos/main/cards.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/rodolfosaavedrardz-dotcom/icos/main/cards.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
